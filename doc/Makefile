@@ -13,8 +13,8 @@ bioinformer.pdf: bioinformer.tex preface.tex stringMatching.tex suffixTree.tex r
 	dvips bioinformer -o -q
 	ps2pdf -dALLOWPSTRANSPARENCY bioinformer.ps
 publish: bioinformer.pdf
-	if [ -d /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/ ]; then \
-                cp bioinformer.pdf /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/; \
+	if [ -d ~/WinHome/Nextcloud/ ]; then \
+                cp bioinformer.pdf ~/WinHome/Nextcloud/docs/; \
 	fi
 clean:
 	rm -f bioinformer.aux bioinformer.bbl bioinformer.blg bioinformer.dvi bioinformer.log bioinformer.pdf bioinformer.ps bioinformer.toc
