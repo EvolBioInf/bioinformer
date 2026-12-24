@@ -8,19 +8,19 @@ dist/bioinformer.zip: lib/gnujaxp.jar lib/jcommon-1.0.0-rc1.jar lib/jfreechart-1
 	zip -r bioinformer.zip bioinformer
 	mv bioinformer.zip dist
 lib/gnujaxp.jar:
-	wget https://owncloud.gwdg.de/index.php/s/B9uuasvkrn3THkd/download -O lib/gnujaxp.jar
+	wget evolbio.files.academiccloud.de/s/wEpbNPd3m75DjkD/download -O lib/gnujaxp.jar
 lib/jcommon-1.0.0-rc1.jar:
-	wget https://owncloud.gwdg.de/index.php/s/4oBVUgRA4CVHW8v/download -O lib/jcommon-1.0.0-rc1.jar
+	wget evolbio.files.academiccloud.de/s/nfC3WGtSpbJwTLk/download -O lib/jcommon-1.0.0-rc1.jar
 lib/jfreechart-1.0.0-rc1.jar:
-	wget https://owncloud.gwdg.de/index.php/s/bfseVrX3IhMxPod/download -O lib/jfreechart-1.0.0-rc1.jar
+	wget evolbio.files.academiccloud.de/s/sZPiSJoKDiMjLgy/download -O lib/jfreechart-1.0.0-rc1.jar
 lib/junit.jar:
-	wget https://owncloud.gwdg.de/index.php/s/KdAeRN5AuxKUcWn/download -O lib/junit.jar
+	wget evolbio.files.academiccloud.de/s/bKNXL4q5oLgLHXM/download -O lib/junit.jar
 lib/maths.jar:
-	wget https://owncloud.gwdg.de/index.php/s/Lef5rxup0YAEnRc/download -O lib/maths.jar
+	wget evolbio.files.academiccloud.de/s/ixB7nWNYBrgokZG/download -O lib/maths.jar
 lib/sequencetools.jar:
-	wget https://owncloud.gwdg.de/index.php/s/mV0mzylO4fION4o/download -O lib/sequencetools.jar
+	wget evolbio.files.academiccloud.de/s/Ax82z9gkgQYboro/download -O lib/sequencetools.jar
 lib/servlet.jar:
-	wget https://owncloud.gwdg.de/index.php/s/IeDCwMFIpwYetga/download -O lib/servlet.jar
+	wget evolbio.files.academiccloud.de/s/CMd9sGHaowp9AoC/download -O lib/servlet.jar
 publish: dist/bioinformer.zip
 	if [ -d ~/WinHome/Nextcloud/ ]; then \
                 cp dist/bioinformer.zip ~/WinHome/Nextcloud/jars/bioinformer/; \
