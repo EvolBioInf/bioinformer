@@ -22,8 +22,8 @@ lib/sequencetools.jar:
 lib/servlet.jar:
 	wget https://owncloud.gwdg.de/index.php/s/IeDCwMFIpwYetga/download -O lib/servlet.jar
 publish: dist/bioinformer.zip
-	if [ -d /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/ ]; then \
-                cp dist/bioinformer.zip /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/jars/bioinformer/; \
+	if [ -d ~/WinHome/Nextcloud/ ]; then \
+                cp dist/bioinformer.zip ~/WinHome/Nextcloud/jars/bioinformer/; \
 	fi
 clean:
 	rm -f lib/*.jar dist/bioinformer.zip bioinformer
