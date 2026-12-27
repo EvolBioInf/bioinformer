@@ -4,7 +4,12 @@
 The file
 [`bioinformer.zip`](https://evolbio.files.academiccloud.de/s/XFdNPDmizNBGdZT)
 unzips into the directory `bioformer`, which contains the program
-`bioinformer.jar`. Start by double-clicking.
+`bioinformer.jar`. Start it by double-clicking. Alternatively, go to the
+Unix command line of your system, change into the newly created directory
+`bioinformer`, and start `bioinformer`. 
+```
+java -jar bioinformer.jar &
+```
 ## Build from Source
 Execute
 ```
@@ -15,9 +20,9 @@ to build `dist/bioinformer.zip`. Change into the directory `dist` and unzip `bio
 cd dist
 unzip bioinformer.zip
 ```
-Change into the newly created directory `bioinformer` and start the
-program.
+Again, change into the newly created directory `bioinformer` and start
+the program.
 ```
 cd bioinformer
-java -jar bioinformer.jar
+java -jar bioinformer.jar &
 ```
